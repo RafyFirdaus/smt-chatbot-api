@@ -1,0 +1,39 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - ask_jam_operasional
+  - ask_alamat
+  - ask_layanan
+  - ask_kontak
+  - nlu_fallback
+  - out_of_scope
+
+responses:
+  utter_greet:
+    - text: "Halo! Selamat datang di PT Solusi Mitra Teknologi. Ada yang bisa saya bantu hari ini?"
+    - text: "Hai! Saya asisten virtual PT Solusi Mitra Teknologi. Silakan tanyakan apa saja seputar layanan kami."
+
+  utter_goodbye:
+    - text: "Terima kasih telah menghubungi PT Solusi Mitra Teknologi. Semoga harimu menyenangkan!"
+    - text: "Sampai jumpa! Jangan ragu untuk menghubungi kami lagi jika ada pertanyaan."
+
+  utter_jam_operasional:
+    - text: "Jam operasional kami adalah Senin - Jumat, pukul 09.00 - 18.00 WIB. Di luar jam tersebut, Anda tetap bisa mengirimkan pesan dan kami akan merespons di hari kerja berikutnya."
+
+  utter_alamat:
+    - text: "Kantor kami beralamat di Jl. Inovasi Digital No. 12, Surabaya, Indonesia. Anda bisa mengunjungi kami di jam kerja ya!"
+
+  utter_layanan:
+    - text: "PT Solusi Mitra Teknologi menyediakan beberapa layanan utama:\n1. Cloud Solutions\n2. Data Analytics & Business Intelligence\n3. Cybersecurity\n4. Software Development (Web & Mobile)\n5. Digital Transformation Consulting\n\nSilakan hubungi kami untuk konsultasi lebih lanjut!"
+
+  utter_kontak:
+    - text: "Anda bisa menghubungi kami melalui:\n- Telepon: (031) 987-6543\n- Email: hello@solusimitra.co.id\n- Alamat: Jl. Inovasi Digital No. 12, Surabaya"
+
+  utter_default:
+    - text: "Maaf, saya kurang memahami pertanyaan Anda. Bisa diulangi dengan cara lain?"
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

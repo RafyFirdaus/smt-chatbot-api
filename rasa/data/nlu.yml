@@ -1,0 +1,137 @@
+version: "3.1"
+
+nlu:
+  - intent: greet
+    examples: |
+      - halo
+      - hai
+      - hi
+      - hello
+      - selamat pagi
+      - selamat siang
+      - selamat sore
+      - permisi
+      - hei
+      - hey
+      - assalamualaikum
+      - p
+      - pagi
+      - siang
+      - sore
+
+  - intent: goodbye
+    examples: |
+      - bye
+      - dadah
+      - sampai jumpa
+      - terima kasih
+      - makasih
+      - ok terima kasih
+      - oke makasih
+      - cukup
+      - sudah cukup
+      - bye bye
+      - selamat tinggal
+      - thanks
+
+  - intent: ask_jam_operasional
+    examples: |
+      - jam operasional
+      - jam berapa buka
+      - jam berapa tutup
+      - buka jam berapa
+      - tutup jam berapa
+      - kapan buka
+      - kapan tutup
+      - jam kerja
+      - hari apa saja buka
+      - apakah buka hari sabtu
+      - apakah buka hari minggu
+      - apakah buka weekend
+      - jadwal operasional
+      - jam buka kantor
+      - working hours
+
+  - intent: ask_alamat
+    examples: |
+      - dimana alamat kantor
+      - alamat kantor
+      - lokasi kantor
+      - dimana lokasi
+      - kantor dimana
+      - alamat
+      - lokasi
+      - dimana kantornya
+      - tempat kantor
+      - alamat perusahaan
+      - kantor ada di mana
+      - bisa ketemu dimana
+      - mau ke kantor
+      - alamatnya dimana
+
+  - intent: ask_layanan
+    examples: |
+      - layanan apa saja
+      - jasa apa saja
+      - apa saja layanan yang tersedia
+      - produk apa saja
+      - bisa bantu apa saja
+      - layanan
+      - jasa
+      - apa yang bisa kalian kerjakan
+      - bidang apa saja
+      - services
+      - list layanan
+      - apa saja yang ditawarkan
+      - mau tanya soal layanan
+      - layanan yang tersedia
+
+  - intent: ask_kontak
+    examples: |
+      - nomor telepon
+      - telepon
+      - email
+      - kontak
+      - cara menghubungi
+      - hubungi kemana
+      - contact
+      - nomor hp
+      - whatsapp
+      - gimana cara hubungi
+      - mau hubungi
+      - kontak perusahaan
+      - email perusahaan
+      - telepon kantor
+
+  - intent: out_of_scope
+    examples: |
+      - apa itu black hole
+      - perbedaan java dan python
+      - siapa presiden indonesia
+      - buatkan saya lagu
+      - ceritakan tentang dinosaurus
+      - apa itu machine learning
+      - bagaimana cara memasak nasi goreng
+      - siapa penemu listrik
+      - apa itu AI
+      - tolong buatkan puisi
+      - berapa jarak bumi ke matahari
+      - apa itu blockchain
+      - siapa itu elon musk
+      - cara belajar programming
+      - apa bedanya frontend dan backend
+      - rekomendasikan film bagus
+      - bagaimana cara diet sehat
+      - apa itu quantum computing
+      - jelaskan teori relativitas
+      - apa itu deep learning
+      - bagaimana cuaca hari ini
+      - siapa pencipta facebook
+      - apa itu NFT
+      - ceritakan sejarah indonesia
+      - apa itu internet of things
+      - berapa harga bitcoin
+      - apa itu React JS
+      - bagaimana cara membuat website
+      - apa perbedaan SQL dan NoSQL
+      - tolong bantu kerjakan PR saya

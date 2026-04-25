@@ -1,0 +1,27 @@
+version: "3.1"
+
+stories:
+  - story: greet and ask FAQ
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_jam_operasional
+      - action: utter_jam_operasional
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: ask layanan then alamat
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_layanan
+      - action: utter_layanan
+      - intent: ask_alamat
+      - action: utter_alamat
+
+  - story: ask kontak
+    steps:
+      - intent: ask_kontak
+      - action: utter_kontak
+      - intent: goodbye
+      - action: utter_goodbye

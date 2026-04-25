@@ -1,0 +1,9 @@
+2026/04/25-20:11:39.040 4a20 Reusing MANIFEST D:\Coding\web\Chatbot\wa-raca-bridge\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/25-20:11:39.040 4a20 Recovering log #24
+2026/04/25-20:11:39.041 4a20 Reusing old log D:\Coding\web\Chatbot\wa-raca-bridge\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000024.log 
+2026/04/25-20:11:40.179 58e8 Compacting 1@1 + 1@2 files
+2026/04/25-20:11:40.198 58e8 Generated table #27@1: 20313 keys, 755314 bytes
+2026/04/25-20:11:40.198 58e8 Compacted 1@1 + 1@2 files => 755314 bytes
+2026/04/25-20:11:40.200 58e8 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/25-20:11:40.200 58e8 Delete type=2 #23
+2026/04/25-20:11:40.200 58e8 Delete type=2 #25
