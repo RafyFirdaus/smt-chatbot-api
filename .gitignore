@@ -1,0 +1,20 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+
+# Rasa model
+rasa/models/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Rasa cache
+.rasa/
+*.db
